@@ -1,0 +1,14 @@
+[project]
+name = "sample-python"
+version = "0.1.0"
+description = "Sample provided as Python experience"
+authors = [
+    {name = "Blain Cribb", email = "blaincribb@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas",
+    "kagglehub",
+    "iso639-lang",
+]
